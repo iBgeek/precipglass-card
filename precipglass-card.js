@@ -79,6 +79,9 @@ function normalizeConfig(raw) {
   TOGGLE_KEYS.forEach((key) => {
     out[key] = src[key] !== false;
   });
+  Object.keys(src).forEach((key) => {
+    if (!(key in out)) out[key] = src[key];
+  });
   return out;
 }
 
