@@ -27,16 +27,14 @@ All screenshots use demo data.
 
 ### Marketplace
 
-Once **Precipglass Card** is available in the Marketplace, you can install it by searching for it:
+**Precipglass Card** is in the Marketplace. Install it by searching for it:
 
 1. Open **Settings > Marketplace** (HACS).
 2. Search for **Precipglass Card**.
 3. Open it and click **Download**.
 4. Reload your browser.
 
-Until then, use the custom repository steps below.
-
-### Manual: add as a custom repository
+### Manual: add as a custom repository (fallback)
 
 1. Open the Marketplace (**Settings > Marketplace**) or **HACS**.
 2. Open the top-right menu and choose **Custom repositories**.
